@@ -1,2 +1,2 @@
 # Registry-Cost
-Tax Calculator Project
+Registration Fee Calculator Project applicable in Philippines.  
